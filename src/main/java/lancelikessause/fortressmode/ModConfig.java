@@ -24,7 +24,7 @@ public class ModConfig {
 	public static float skeletonRetreatDistance =  5f;
 	public static float skeletonRetreatSpeed = 0.06f;
 	public static int skeletonFireRate = 25;
-	public static float skeletonProjectileSpeed = 1f;
+	public static float skeletonProjectileSpeed = 0.8f;
 	public static int spiderFireRate = 30;
 	public static float spiderProjectileSpeed = 1.5f;
 	public static float spiderFireDistance = 15f;
