@@ -7,6 +7,7 @@
     "/assets/fortressmode/models/entity/troll/troll.geo.json",
     "/assets/fortressmode/models/entity/automoton/automoton.geo.json",
     "/assets/fortressmode/models/entity/ghost/ghost.geo.json",
+    "/assets/fortressmode/models/entity/treeman/treeman.geo.json",
     "/assets/minecraft/models/entity/zombie/zombie.geo.json"
   ],
   "renderers": {
@@ -28,6 +29,9 @@
     },
     "fortressmode:lich": {
       "main": "geometry.lich"
+    },
+    "fortressmode:treeman": {
+      "main": "geometry.treeman"
     }
   }
 }

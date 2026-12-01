@@ -1,3 +1,4 @@
+/*
 package lancelikessause.fortressmode.entity;
 
 import net.minecraft.core.entity.Entity;
@@ -17,8 +18,8 @@ public class MobAutomaton extends MobPathfinder {
 		super(world);
 		this.setTextureIdentifier("fortressmode", "automaton");
 	}
+/**find monsters to target for shooting**//*
 
-	/**find monsters to target for shooting**/
 	protected void updateAI() {
 		super.updateAI();
 		if (this.getTarget() == null && !this.hasPath() && this.world.rand.nextInt(50) == 0) {
@@ -39,7 +40,9 @@ public class MobAutomaton extends MobPathfinder {
 	}
 
 
-	/**shoot at target**/
+	*/
+/**shoot at target**//*
+
 	protected void attackEntity(@NotNull Entity entity, float distance) {
 		if (distance < 10.0F) {
 			double d = entity.x - this.x;
@@ -62,3 +65,4 @@ public class MobAutomaton extends MobPathfinder {
 		}
 	}
 }
+*/

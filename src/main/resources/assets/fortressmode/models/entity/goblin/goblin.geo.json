@@ -1,0 +1,64 @@
+{
+	"format_version": "1.10.0",
+	"geometry.goblin": {
+		"texturewidth": 64,
+		"textureheight": 64,
+		"visible_bounds_width": 3,
+		"visible_bounds_height": 4.5,
+		"visible_bounds_offset": [0, 1.75, 0],
+		"bones": [
+			{
+				"name": "goblin",
+				"pivot": [0, 0, 0]
+			},
+			{
+				"name": "head",
+				"parent": "goblin",
+				"pivot": [0, 22, 0],
+				"cubes": [
+					{"origin": [-3, 20, -3], "size": [6, 6, 6], "uv": [0, 0]}
+				]
+			},
+			{
+				"name": "torso",
+				"parent": "goblin",
+				"pivot": [0, 24, 0],
+				"cubes": [
+					{"origin": [-3, 10, -1], "size": [6, 10, 3], "uv": [0, 12]}
+				]
+			},
+			{
+				"name": "rightArm",
+				"parent": "goblin",
+				"pivot": [-5, 22, 0],
+				"cubes": [
+					{"origin": [-6, 10, -1], "size": [3, 10, 3], "uv": [12, 25]}
+				]
+			},
+			{
+				"name": "leftArm",
+				"parent": "goblin",
+				"pivot": [5, 22, 0],
+				"cubes": [
+					{"origin": [3, 10, -1], "size": [3, 10, 3], "uv": [12, 25]}
+				]
+			},
+			{
+				"name": "rightLeg",
+				"parent": "goblin",
+				"pivot": [-1.9, 12, 0],
+				"cubes": [
+					{"origin": [-2.9, 0, -1], "size": [3, 10, 3], "uv": [0, 25]}
+				]
+			},
+			{
+				"name": "leftLeg",
+				"parent": "goblin",
+				"pivot": [1.9, 12, 0],
+				"cubes": [
+					{"origin": [-0.1, 0, -1], "size": [3, 10, 3], "uv": [0, 25]}
+				]
+			}
+		]
+	}
+}

@@ -2,7 +2,6 @@ package lancelikessause.fortressmode.mixin;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import lancelikessause.fortressmode.ModConfig;
-import net.minecraft.core.entity.Entity;
 import net.minecraft.core.entity.monster.MobSlime;
 import net.minecraft.core.entity.player.Player;
 import net.minecraft.core.util.helper.DamageType;
@@ -21,7 +20,7 @@ public abstract class SlimeMixin {
 		return original + ModConfig.slimeMaxHealth;
 	}
 
-    @ModifyConstant(method = "<init>", constant = @Constant(intValue = 20))
+    @ModifyConstant(method = "<init>*", constant = @Constant(intValue = 20))
     private int decreaseJumpDelay(int original) {return ModConfig.slimeJumpDelay;}
 
 	@Inject(method = "playerTouch", at = @At("HEAD"))
@@ -30,7 +29,7 @@ public abstract class SlimeMixin {
 		int size = slime.getSlimeSize();
 		if (size == 1 && slime.canEntityBeSeen(player) && (double)slime.distanceTo(player) < 1.0) {
 			player.hurt(slime, size, DamageType.COMBAT);
-			slime.world.playSoundAtEntity((Entity)null, slime, "mob.slimeattack", 1.0F,
+			slime.world.playSoundAtEntity(null, slime, "mob.slimeattack", 1.0F,
 				(slime.world.rand.nextFloat() - slime.world.rand.nextFloat()) * 0.2F + 1.0F);
 		}
 	}

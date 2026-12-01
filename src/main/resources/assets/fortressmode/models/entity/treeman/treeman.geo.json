@@ -1,0 +1,55 @@
+{
+	"format_version": "1.10.0",
+	"geometry.treeman": {
+		"texturewidth": 128,
+		"textureheight": 128,
+		"visible_bounds_width": 3,
+		"visible_bounds_height": 4.5,
+		"visible_bounds_offset": [0, 1.75, 0],
+		"bones": [
+			{
+				"name": "head",
+				"pivot": [0, 24, 0],
+				"cubes": [
+					{"origin": [-3, 37, -4], "size": [10, 10, 10], "uv": [44, 0]},
+					{"origin": [-4, 36, -5], "size": [12, 12, 12], "uv": [0, 30]}
+				]
+			},
+			{
+				"name": "body",
+				"pivot": [0, 24, 0],
+				"cubes": [
+					{"origin": [-5, 18, -6], "size": [11, 19, 11], "uv": [0, 0]}
+				]
+			},
+			{
+				"name": "rightArm",
+				"pivot": [-8, 33, 1],
+				"cubes": [
+					{"origin": [-11, 9, -2], "size": [6, 24, 6], "uv": [48, 20]}
+				]
+			},
+			{
+				"name": "leftArm",
+				"pivot": [8, 36, -2],
+				"cubes": [
+					{"origin": [5.9, 18, -4], "size": [4, 18, 4], "uv": [0, 54]}
+				]
+			},
+			{
+				"name": "rightLeg",
+				"pivot": [-2.9, 18, 1],
+				"cubes": [
+					{"origin": [-4.9, 0, -1], "size": [4, 18, 4], "uv": [0, 54]}
+				]
+			},
+			{
+				"name": "leftLeg",
+				"pivot": [3.9, 18, -2],
+				"cubes": [
+					{"origin": [1.9, 0, -4], "size": [4, 18, 4], "uv": [0, 54]}
+				]
+			}
+		]
+	}
+}

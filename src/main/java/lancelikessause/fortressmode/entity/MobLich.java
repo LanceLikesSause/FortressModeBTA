@@ -1,3 +1,4 @@
+/*
 package lancelikessause.fortressmode.entity;
 
 import net.minecraft.core.entity.Entity;
@@ -24,8 +25,8 @@ public class MobLich extends MobMonster{
 		this.heightOffset *= 6.0F;
 		this.bbWidth = 0.3f;
 	}
-
-	/**randomly see if the lich can summon mobs to not be too op**/
+	*/
+/*randomly see if the lich can summon mobs to not be too op/
 	public void onLivingUpdate(){
 		super.onLivingUpdate();
 		if (!this.world.isClientSide) {
@@ -41,9 +42,8 @@ public class MobLich extends MobMonster{
 			this.world.entityJoinedWorld(mobZombie);
 		}
 	}
-
-
-
+	*//*
 
 
 }
+*/

@@ -20,7 +20,7 @@ public abstract class ZombiePigmanMixin {
 
 	@ModifyConstant(method = "<init>", constant = @Constant(floatValue = 0.5F))
 	private float increaseZombiePigmanSpeed(float original) {
-		return ModConfig.monsterMoveSpeed;
+		return ModConfig.zombieMoveSpeed;
 	}
 
 

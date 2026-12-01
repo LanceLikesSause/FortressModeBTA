@@ -1,3 +1,4 @@
+/*
 package lancelikessause.fortressmode.items;
 
 import net.minecraft.core.item.Item;
@@ -7,3 +8,4 @@ public class ItemIronKey extends Item {
 		super(name, namespaceId, id);
 	}
 }
+*/

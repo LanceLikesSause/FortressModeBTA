@@ -1,3 +1,4 @@
+/*
 package lancelikessause.fortressmode.items;
 
 import net.minecraft.core.entity.Entity;
@@ -37,3 +38,4 @@ public class ItemHammer extends ItemToolSword {
 		return (int) (fallDistance * 10);
 	}
 }
+*/

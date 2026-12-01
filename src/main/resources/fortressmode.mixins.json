@@ -6,11 +6,15 @@
     "defaultRequire": 1
   },
   "mixins": [
+    "BedMixin",
     "BiomeMixin",
     "CreeperMixin",
     "MobMixin",
     "MonsterMixin",
     "PathfindingMixin",
+    "PigMixin",
+    "PlayerMixin",
+    "RawMeatMixin",
     "SkeletonMixin",
     "SlimeMixin",
     "SpiderMixin",

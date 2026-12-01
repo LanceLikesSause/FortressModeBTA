@@ -15,12 +15,14 @@ public abstract class CreeperMixin {
     @Shadow
     int timeSinceIgnited;
 
+	@Shadow
+	protected abstract void attackEntity(Entity entity, float distance);
+
 	/**Creeper jumps at the player/target when exploding**/
     @Inject(method = "attackEntity", at = @At("HEAD"))
     private void jumpWhenFuseStarts(Entity entity, float distance, CallbackInfo ci) {
         Entity creeper = (MobCreeper)(Object)this;
         if (!creeper.world.isClientSide && this.timeSinceIgnited >= ModConfig.creeperJumpStage && creeper.onGround) {
-
 			double d = entity.x - creeper.x;
 			double d1 = entity.z - creeper.z;
 			float f2 = MathHelper.sqrt(d * d + d1 * d1);
@@ -29,4 +31,10 @@ public abstract class CreeperMixin {
 			creeper.yd = ModConfig.creeperJumpHeight;
         }
     }
+
+	@Inject(method = "attackBlockedEntity", at = @At("HEAD"), cancellable = true)
+	protected void explodeEvenWhenBlocked(Entity entity, float f, CallbackInfo ci) {
+		attackEntity(entity, f);
+		ci.cancel();
+	}
 }

@@ -1,18 +1,4 @@
-package lancelikessause.fortressmode.entity.renderer;
-
-import lancelikessause.fortressmode.entity.MobAutomaton;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
-import net.minecraft.client.render.entity.MobRendererBiped;
-import net.minecraft.core.util.helper.MathHelper;
-import org.jetbrains.annotations.NotNull;
-import org.jetbrains.annotations.Nullable;
-import org.useless.dragonfly.models.entity.BoneTransform;
-import org.useless.dragonfly.models.entity.StaticEntityModel;
-
-/**
- * Reuses the vanilla skeleton geometry with bow-arm posing for the automaton.
- */
+/*
 @Environment(EnvType.CLIENT)
 public class MobRendererAutomaton extends MobRendererBiped<MobAutomaton> {
 	public MobRendererAutomaton() {
@@ -51,3 +37,4 @@ public class MobRendererAutomaton extends MobRendererBiped<MobAutomaton> {
 		return model1;
 	}
 }
+*/

@@ -15,5 +15,4 @@ public abstract class ZombieMixin {
         return ModConfig.zombieMoveSpeed;
     }
 
-
 }

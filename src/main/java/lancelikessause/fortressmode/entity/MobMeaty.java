@@ -1,3 +1,4 @@
+/*
 package lancelikessause.fortressmode.entity;
 
 import net.minecraft.core.entity.Entity;
@@ -12,11 +13,21 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class MobMeaty extends MobPathfinder{
-	public int healAmount = 5; /*how much HP to restore*/
-	public int healWait = 10; /*time between restoring HP*/
-	public int healTimer = 0; /*keeps track of time between heals*/
-	public int downedTimer = 0; /*keeps track of how long this mob has been downed*/
-	public int downedWait = 100; /*time until getting back up*/
+	public int healAmount = 5; */
+/*how much HP to restore*//*
+
+	public int healWait = 10; */
+/*time between restoring HP*//*
+
+	public int healTimer = 0; */
+/*keeps track of time between heals*//*
+
+	public int downedTimer = 0; */
+/*keeps track of how long this mob has been downed*//*
+
+	public int downedWait = 100; */
+/*time until getting back up*//*
+
 	private final float normalMoveSpeed;
 	private boolean hasTriggeredDownedState;
 
@@ -25,6 +36,7 @@ public class MobMeaty extends MobPathfinder{
 		this.setTextureIdentifier("fortressmode", "meaty");
 		this.normalMoveSpeed = this.moveSpeed;
 	}
+
 	protected void defineSynchedData() {
 		super.defineSynchedData();
 		this.entityData.define(8, (byte)0, Byte.class);
@@ -34,16 +46,22 @@ public class MobMeaty extends MobPathfinder{
 	}
 
 	protected void attackEntity(@NotNull Entity entity, float distance) {
-		/**heal the target monster if the healWait variable is 0**/
+		*/
+/*heal the target monster if the healWait variable is 0*//*
+
 		healMonster(entity, distance);
 	}
 	protected void updateAI() {
 		super.updateAI();
 		if (!this.world.isClientSide) {
-			/**find monsters to target for healing**/
+			*/
+/*find monsters to target for healing*//*
+
 			findMonsters();
 		}
-		/*this.moveSpeed = this.getDowned() == 1 ? 0.0F : this.normalMoveSpeed;*/
+		*/
+/*this.moveSpeed = this.getDowned() == 1 ? 0.0F : this.normalMoveSpeed;*//*
+
 	}
 	public void findMonsters(){
 		if (this.getTarget() == null && !this.hasPath() && this.world.rand.nextInt(50) == 0) {
@@ -77,3 +95,4 @@ public class MobMeaty extends MobPathfinder{
 	protected String getHurtSound() { return "fortressmode:mob.meaty.hurt"; }
 	protected String getDeathSound() { return "fortressmode.mob.meaty.death"; }
 }
+*/

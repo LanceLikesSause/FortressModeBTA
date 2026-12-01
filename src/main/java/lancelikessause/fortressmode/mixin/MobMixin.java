@@ -2,7 +2,9 @@ package lancelikessause.fortressmode.mixin;
 
 import lancelikessause.fortressmode.ModConfig;
 import net.minecraft.core.entity.Mob;
+import net.minecraft.core.entity.monster.MobCreeper;
 import net.minecraft.core.entity.monster.MobMonster;
+import net.minecraft.core.entity.monster.MobSkeleton;
 import net.minecraft.core.entity.monster.MobZombie;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.Constant;
@@ -11,17 +13,27 @@ import org.spongepowered.asm.mixin.injection.ModifyConstant;
 @Mixin(Mob.class)
 public abstract class MobMixin {
 
-	/*** find the Skeleton and Creeper's walking speed variable which is 0.7f and change it to 1.0f**/
+	/**find the Skeleton and Creeper's walking speed variable which is 0.7f and change it to 1.0f**/
 	@ModifyConstant(method = "<init>", constant = @Constant(floatValue = 0.7F))
 	private float increaseSpeed(float original) {
 		Class<?> entityClass = this.getClass();
-		return !MobZombie.class.isAssignableFrom(entityClass) && MobMonster.class.isAssignableFrom(entityClass) ? ModConfig.monsterMoveSpeed : original;
+		if (MobSkeleton.class.isAssignableFrom(entityClass)) {
+			return ModConfig.skeletonMoveSpeed;
+		} else if (MobCreeper.class.isAssignableFrom(entityClass)) {
+			return ModConfig.creeperMoveSpeed;
+		}
+		return original;
 	}
 
 	/*** lower base knockback when attacking mobs and lower it more with shields**/
 	@ModifyConstant(method = "knockBack", constant = @Constant(floatValue = 0.4f))
 	private float lowerKnockback(float original) {
-		original = ModConfig.knockback;
+		Class<?> entityClass = this.getClass();
+		if (MobZombie.class.isAssignableFrom(entityClass)) {
+			original = ModConfig.zombieKnockback;
+		} else if (MobMonster.class.isAssignableFrom(entityClass)) {
+			original = ModConfig.monsterknockback;
+		}
 
 		/*Mob mob = (Mob) (Object) this;
 		ItemStack heldItem;

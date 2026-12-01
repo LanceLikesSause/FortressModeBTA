@@ -10,11 +10,18 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(MobWolf.class)
 public abstract class WolfMixin {
 
-	@Inject(method = "spawnInit", at = @At("TAIL"))
+	/**Makes wolves hostile sometimes if it isn't tamed**/
+	@Inject(method = "tick", at = @At("TAIL"))
 	private void makeSomeWolvesHostile(CallbackInfo ci) {
 		MobWolf wolf = (MobWolf) (Object) this;
-		if (!wolf.world.isClientSide && wolf.world.rand.nextInt(ModConfig.wolfAngryChance) == 0) {
-			wolf.setWolfAngry(true);
+		if (!wolf.world.isClientSide) {
+			if (wolf.world.rand.nextInt(ModConfig.wolfAngryChance) == 0) {
+				if (!wolf.isWolfTamed()) {
+					if (wolf.world.getClosestPlayerToEntity(wolf, 16) != null) {
+						wolf.setWolfAngry(true);
+					}
+				}
+			}
 		}
 	}
 }

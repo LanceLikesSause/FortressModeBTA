@@ -30,10 +30,10 @@
 			{
 				"name": "rightArm",
 				"parent": "root",
-				"pivot": [-5, 22, 0],
+				"pivot": [-5, 22, 1],
 				"rotation": [-90, 0, 0],
 				"cubes": [
-					{"origin": [-8, 12, -2], "size": [4, 12, 4], "uv": [24, 16]}
+					{"origin": [-8, 11, -1], "size": [4, 12, 4], "uv": [24, 16]}
 				]
 			},
 			{

@@ -1,3 +1,4 @@
+/*
 package lancelikessause.fortressmode.items;
 
 import net.minecraft.core.item.material.ToolMaterial;
@@ -50,3 +51,4 @@ public class ShieldMaterials extends ToolMaterial {
 	}
 
 }
+*/

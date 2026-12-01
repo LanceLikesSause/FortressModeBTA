@@ -2,8 +2,8 @@ package lancelikessause.fortressmode.models;
 
 import lancelikessause.fortressmode.blocks.ModBlocks;
 import lancelikessause.fortressmode.entity.*;
-import lancelikessause.fortressmode.entity.renderer.*;
-import lancelikessause.fortressmode.items.ModItems;
+//import lancelikessause.fortressmode.entity.renderer.*;
+//import lancelikessause.fortressmode.items.ModItems;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.render.EntityRendererDispatcher;
@@ -11,12 +11,12 @@ import net.minecraft.client.render.block.model.BlockModelCrossedSquares;
 import net.minecraft.client.render.block.model.BlockModelDispatcher;
 import net.minecraft.client.render.entity.EntityRendererSprite;
 import net.minecraft.client.render.item.model.ItemModelDispatcher;
-import net.minecraft.client.render.item.model.ItemModelStandard;
-import net.minecraft.core.item.Item;
+//import net.minecraft.client.render.item.model.ItemModelStandard;
+//import net.minecraft.core.item.Item;
 import net.minecraft.core.item.Items;
-import org.useless.dragonfly.DisplayPos;
+//import org.useless.dragonfly.DisplayPos;
 
-import static lancelikessause.fortressmode.FortressmodeMain.MOD_ID;
+//import static lancelikessause.fortressmode.FortressmodeMain.MOD_ID;
 
 @Environment(EnvType.CLIENT)
 public class ModModels {
@@ -32,7 +32,7 @@ public class ModModels {
 		 */
 	}
 
-	private ItemModelStandard createShieldModel(Item shield, String texture) {
+	/*private ItemModelStandard createShieldModel(Item shield, String texture) {
 		ItemModelStandard shieldModel = new ItemModelStandard(shield).setIcon(MOD_ID + ":item/" + texture);
 		shieldModel.setDisplayPos("firstperson_righthand", new DisplayPos(0.070625F, 0.2F, 0.070625F, 0.0F, 0.0F, 0F, 0.68F, 0.68F, 0.68F));
 		shieldModel.setDisplayPos("firstperson_lefthand", new DisplayPos(0.070625F, 0.2F, 0.070625F, 0.0F, 0.0F, 0F, 0.68F, 0.68F, 0.68F));
@@ -49,14 +49,17 @@ public class ModModels {
 		hammerModel.setDisplayPos("thirdperson_lefthand", new DisplayPos(0.0F, 0.85F, 0.03125F, 0.0F, 90.0F, -55.0F, 1.7F, 1.7F, 1.7F));
 		return hammerModel;
 	}
+	*/
 
 	public void initEntityModels(EntityRendererDispatcher dispatcher) {
-		/*dispatcher.assignRenderer(MobAutomaton.class, new MobRendererAutomaton());
+		/*
+		dispatcher.assignRenderer(MobAutomaton.class, new MobRendererAutomaton());
 		dispatcher.assignRenderer(MobTroll.class, new MobRendererTroll());
 		dispatcher.assignRenderer(MobGhost.class, new MobRendererGhost());
 		dispatcher.assignRenderer(MobMeaty.class, new MobRendererMeaty());
 		dispatcher.assignRenderer(MobLich.class, new MobRendererLich());
 		dispatcher.assignRenderer(MobGoblin.class, new MobRendererGoblin());
+		dispatcher.assignRenderer(MobTreeman.class, new MobRendererTreeman());
 		 */
 
 		dispatcher.assignRenderer(ProjectileSpiderweb.class, new EntityRendererSprite<>(Items.STRING).setScale(2.0f));
