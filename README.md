@@ -4,8 +4,7 @@ v0.1.4
 <details>
 <summary>Harder monsters</summary>
 
-All Hostile Mobs: their speed is now as fast as the player's walking speed 
-and their knockback is now half of the default.
+All Hostile Mobs: their speeds have been increased, their knockback lowered, and can detect the player from farther away.
 
 Zombies: will now see the player from a lot farther away and their HP is now 40 instead of the usual 20 and Armored Zombies will now have 80 instead of 40.
 
