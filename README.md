@@ -1,5 +1,6 @@
 # Fortress Mode
 
+>!
 ## Harder vanilla monsters
 
 All Hostile Mobs: their speed is now as fast as the player's walking speed 
@@ -23,11 +24,11 @@ Wolves: now have a chance to be hostile.
 
 Pigs: will "ram" the player sometimes or when attacked. They also now drop 0-2 porkchops rather than 1-2.
 
-##Food changes
+## Food changes
 
 Raw meats will sometimes deal damage when eaten.
 
-#Bed changes
+## Bed changes
 
 Will sometimes break into 3 planks when trying to sleep.
 
