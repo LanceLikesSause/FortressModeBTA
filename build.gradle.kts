@@ -40,6 +40,7 @@ dependencies {
 	implementation(libs.halplibe) // If you do not need halplibe you can delete this line
 
 	// Only required at compilation
+	compileOnly(libs.modMenu)
 	// provides documentation, can be removed if that isn't needed
 	compileOnly(libs.bundles.btaLwjgl)
 	compileOnly(libs.joml)
@@ -90,6 +91,9 @@ tasks {
 		sourceCompatibility = javaVersion.get().toString()
 		targetCompatibility = javaVersion.get().toString()
 		if (javaVersion.get() > 8) options.release = javaVersion
+	}
+	named<JavaExec>("runClient") {
+		environment("ALSOFT_DRIVERS", System.getenv("ALSOFT_DRIVERS") ?: "pulse,alsa")
 	}
 	named<UpdateDaemonJvm>("updateDaemonJvm") {
 		languageVersion = libs.versions.gradleJava.map { JavaLanguageVersion.of(it.toInt()) }

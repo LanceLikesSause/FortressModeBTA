@@ -1,0 +1,25 @@
+tougher.automaton.name=Automa
+tougher.troll.name=Troll
+tougher.wraith.name=wraith
+tougher.meaty.name=Meaty
+tougher.lich.name=Lich
+tougher.treant.name=Treant
+tougher.goblin.name=Goblin
+
+item.tougher.wood_shield.name=Wooden Shield
+item.tougher.stone_shield.name=Stone Shield
+item.tougher.iron_shield.name=Iron Shield
+item.tougher.gold_shield.name=Gold Shield
+item.tougher.diamond_shield.name=Diamond Shield
+item.tougher.steel_shield.name=Steel Shield
+item.tougher.hammer.name=Hammer
+item.tougher.lantern_lit.name=Lit Lantern
+item.tougher.lantern_lit.desc=Portable light.
+item.tougher.lantern_unlit.name=Unlit Lantern
+item.tougher.lantern_unlit.desc=Right click to light it with coal or sticks!
+item.tougher.flesh.name=Flesh
+item.tougher.flesh.desc=temp
+item.tougher.mace.name=Mace
+item.tougher.mace.desc=temp
+
+

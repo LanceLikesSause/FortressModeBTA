@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "fortressmode",
+	"id": "tougher",
 	"version": "${version}",
-	"name": "Fortress Mode",
+	"name": "Tougher Than Adventure",
 	"description": "Makes life h-e-double-hockey-sticks for poor Steve.",
 	"authors": [
-		"Sause"
+		"LanceLikesSause"
 	],
 	"contact": {
 		"homepage": "",
@@ -16,14 +16,17 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"lancelikessause.fortressmode.FortressmodeMain"
+			"lancelikessause.tougher.TougherMod"
 		],
 		"client": [
-			"lancelikessause.fortressmode.ModClient"
+			"lancelikessause.tougher.TougherClient"
+		],
+		"modmenu": [
+			"lancelikessause.tougher.TougherClient"
 		]
 	},
 	"mixins": [
-      "fortressmode.mixins.json"
+      "tougher.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=${fabricloader}",

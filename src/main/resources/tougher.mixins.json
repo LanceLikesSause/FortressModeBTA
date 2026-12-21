@@ -1,0 +1,43 @@
+{
+  "required": true,
+  "package": "lancelikessause.tougher.extra.mixin",
+  "compatibilityLevel": "JAVA_${java}",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "biome_changes.AddSpawning",
+    "biome_changes.AddSpawningNether",
+    "block_changes.BedBreakMix",
+    "block_changes.FlowerMixin",
+    "block_changes.WheatMix",
+    "block_changes.SaplingMix",
+    "block_changes.TorchMix",
+    "mob_changes.PlayerSleepMix",
+    "block_changes.LeavesMix",
+    "mob_changes.ChickenMix",
+    "mob_changes.CreeperMix",
+    "mob_changes.MobMix",
+    "mob_changes.MonsterMix",
+    "mob_changes.PigMix",
+    "item_changes.RawMeatMix",
+    "mob_changes.SkeletonMix",
+    "mob_changes.SlimeMix",
+    "mob_changes.SpiderMix",
+    "mob_changes.WolfMix",
+    "mob_changes.ZombieArMix",
+    "mob_changes.ZombieMix",
+    "mob_changes.ZPigmMix",
+    "mob_changes.PathfindMix",
+    "mob_changes.EntityMix"
+  ],
+  "client": [
+    "client_changes.DigParticlesLightingMix",
+    "client_changes.EntityLightingMix",
+    "client_changes.CaveFogMix",
+    "client_changes.HardcoreDarknessMix",
+    "client_changes.LightingIndexMix",
+    "client_changes.LightingRefreshMix",
+    "client_changes.ParticleLightingMix"
+  ]
+}

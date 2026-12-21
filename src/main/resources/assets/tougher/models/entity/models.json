@@ -1,0 +1,37 @@
+{
+  "model_paths": [
+    "/assets/tougher/models/entity/goblin.geo.json",
+    "/assets/tougher/models/entity/meaty_downed.geo.json",
+    "/assets/tougher/models/entity/lich.geo.json",
+    "/assets/tougher/models/entity/meaty.geo.json",
+    "/assets/tougher/models/entity/troll.geo.json",
+    "/assets/tougher/models/entity/automoton.geo.json",
+    "/assets/tougher/models/entity/wraith.geo.json",
+    "/assets/tougher/models/entity/treant.geo.json",
+    "/assets/minecraft/models/entity/zombie.geo.json"
+  ],
+  "renderers": {
+    "tougher:goblin": {
+      "main": "geometry.goblin"
+    },
+    "tougher:automoton": {
+      "main": "geometry.zombie"
+    },
+    "tougher:troll": {
+      "main": "geometry.troll"
+    },
+    "tougher:wraith": {
+      "main": "geometry.wraith"
+    },
+    "tougher:meaty": {
+      "main": "geometry.meaty",
+      "downed": "geometry.meaty_downed"
+    },
+    "tougher:lich": {
+      "main": "geometry.lich"
+    },
+    "tougher:treant": {
+      "main": "geometry.treant"
+    }
+  }
+}

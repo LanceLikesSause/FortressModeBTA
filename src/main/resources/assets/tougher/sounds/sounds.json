@@ -1,0 +1,65 @@
+{
+  "mob.troll.moan": {
+    "sounds": [
+      "mob/troll/moan.ogg"
+    ]
+  },
+  "mob.troll.hurt": {
+    "sounds": [
+      "mob/troll/hurt.ogg"
+    ]
+  },
+  "mob.troll.death": {
+    "sounds": [
+      "mob/troll/death.ogg"
+    ]
+  },
+  "mob.meaty.moan": {
+    "sounds": [
+      "mob/meaty/moan.ogg"
+    ]
+  },
+  "mob.meaty.hurt": {
+    "sounds": [
+      "mob/meaty/hurt1.ogg",
+      "mob/meaty/hurt2.ogg"
+    ]
+  },
+  "mob.meaty.death": {
+    "sounds": [
+      "mob/meaty/death.ogg"
+    ]
+  },
+  "mob.goblin.moan": {
+    "sounds": [
+      "mob/goblin/moan.ogg"
+    ]
+  },
+  "mob.goblin.hurt": {
+    "sounds": [
+	"mob/goblin/hurt1.ogg",
+	"mob/goblin/hurt2.ogg"
+    ]
+  },
+  "mob.goblin.death": {
+    "sounds": [
+      "mob/goblin/death.ogg"
+    ]
+  },
+  "mob.wraith.moan": {
+    "sounds": [
+      "mob/wraith/hurt1.ogg"
+    ]
+  },
+  "mob.wraith.hurt": {
+    "sounds": [
+	  "mob/wraith/hurt1.ogg"
+    ]
+  },
+  "mob.wraith.death": {
+    "sounds": [
+      "mob/wraith/hurt1.ogg"
+    ]
+  }
+}
+

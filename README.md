@@ -14,7 +14,7 @@ Creepers: will jump towards the player when it's charged up.
 
 Spiders: move a bit faster then the player and will shoot spiderwebs at the player or target.
 
-Slimes: baby slimes will now deal damage.
+Slimes: baby slimes will now deal damage. They will now capt
 
 Wolves: now have a chance to be hostile
 
@@ -22,8 +22,10 @@ Zombie Pigman: have a chance to be hostile
 
 (might add new mobs soon)
 
+## Harder vanilla animals
+Pig ram to player
 
-
+Animals flee when hurt
 
 
 
