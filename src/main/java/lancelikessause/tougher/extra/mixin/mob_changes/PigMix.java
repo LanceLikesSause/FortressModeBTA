@@ -1,6 +1,5 @@
 package lancelikessause.tougher.extra.mixin.mob_changes;
 
-import lancelikessause.tougher.TougherConfig;
 import net.minecraft.core.entity.Entity;
 import net.minecraft.core.entity.animal.MobPig;
 import net.minecraft.core.item.Items;
@@ -47,39 +46,37 @@ public abstract class PigMix {
 
 	@Inject(method = "updateAI", at = @At("TAIL"))
 	private void hostilePigUpdate(CallbackInfo ci) {
-		if (TougherConfig.animalChanges) {
-			MobPig pig = (MobPig) (Object) this;
+		MobPig pig = (MobPig) (Object) this;
 
-			Player target = (Player) findPlayerToRam();
-			if (target != null) {
-				if (ramTimer == 0) {
-					targetLastPos = target.getPosition(1, true);
-				}
+		Player target = (Player) findPlayerToRam();
+		if (target != null) {
+			if (ramTimer == 0) {
+				targetLastPos = target.getPosition(1, true);
+			}
 
-				ramTimer--;
+			ramTimer--;
 
-				if (targetLastPos != null) {
-					if (ramTimer <= 0) {
-						rammingProgress--;
+			if (targetLastPos != null) {
+				if (ramTimer <= 0) {
+					rammingProgress--;
 
-						double d = targetLastPos.x() - pig.x;
-						double d1 = targetLastPos.z() - pig.z;
-						float f2 = MathHelper.sqrt(d * d + d1 * d1);
-						if (f2 > 2) {
-							pig.xd = d / f2 * PIG_RAMMING_SPEED + pig.xd;
-							pig.zd = d1 / f2 * PIG_RAMMING_SPEED + pig.zd;
-						}
-						//look at last target position
-						float yaw = (float) (Math.atan2(d1, d) * 180.0 / Math.PI) - 90.0F;
-						pig.setRot(yaw, pig.xRot);
+					double d = targetLastPos.x() - pig.x;
+					double d1 = targetLastPos.z() - pig.z;
+					float f2 = MathHelper.sqrt(d * d + d1 * d1);
+					if (f2 > 2) {
+						pig.xd = d / f2 * PIG_RAMMING_SPEED + pig.xd;
+						pig.zd = d1 / f2 * PIG_RAMMING_SPEED + pig.zd;
+					}
+					//look at last target position
+					float yaw = (float) (Math.atan2(d1, d) * 180.0 / Math.PI) - 90.0F;
+					pig.setRot(yaw, pig.xRot);
 
-						damageWhenRammedInto(target, pig.distanceTo(target));
+					damageWhenRammedInto(target, pig.distanceTo(target));
 
-						if (rammingProgress <= 0 || f2 < 2) {
-							rammingProgress = PIG_RAMMING_LENGTH;
-							ramTimer = pig.world.rand.nextInt(PIG_RAM_WAIT);
-							targetLastPos = null;
-						}
+					if (rammingProgress <= 0 || f2 < 2) {
+						rammingProgress = PIG_RAMMING_LENGTH;
+						ramTimer = pig.world.rand.nextInt(PIG_RAM_WAIT);
+						targetLastPos = null;
 					}
 				}
 			}

@@ -20,9 +20,6 @@
 		],
 		"client": [
 			"lancelikessause.tougher.TougherClient"
-		],
-		"modmenu": [
-			"lancelikessause.tougher.TougherClient"
 		]
 	},
 	"mixins": [
@@ -32,8 +29,5 @@
 		"fabricloader": ">=${fabricloader}",
 		"minecraft": "*",
 		"java": ">=${java}"
-	},
-	"suggests": {
-		"modmenu": ">=${modmenu}"
 	}
 }

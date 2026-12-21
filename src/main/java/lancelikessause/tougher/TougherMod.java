@@ -19,7 +19,6 @@ public class TougherMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		TougherConfig.load();
 		CommonEvents.BEFORE_GAME_START.listen(Key.of(MOD_ID), this::beforeGameStart);
 		CommonEvents.RECIPES_READY.listen(Key.of(MOD_ID), TougherRecipes::initalizeRecipes);
 		CommonEvents.AFTER_GAME_START.listen(Key.of(MOD_ID), this::afterGameStart);
@@ -27,7 +26,6 @@ public class TougherMod implements ModInitializer {
 	}
 
 	public void beforeGameStart() {
-		TougherConfig.initialize();
 		TougherItems.initializeItems();
 		TougherEntities.initializeEntities();
 		TougherBlocks.initializeBlocks();

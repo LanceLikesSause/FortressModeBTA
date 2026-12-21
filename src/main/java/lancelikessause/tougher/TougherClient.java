@@ -64,9 +64,4 @@ public class TougherClient implements ClientModInitializer, ModMenuApi {
 	public String getModId() {
 		return MOD_ID;
 	}
-
-	//@Override
-	//public Function<Screen, ? extends Screen> getConfigScreenFactory() {
-	//	return ModConfigScreen::new;
-	//}
 }

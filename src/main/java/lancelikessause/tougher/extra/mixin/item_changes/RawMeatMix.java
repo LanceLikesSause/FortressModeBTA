@@ -1,6 +1,5 @@
 package lancelikessause.tougher.extra.mixin.item_changes;
 
-import lancelikessause.tougher.TougherConfig;
 import net.minecraft.core.item.Item;
 import net.minecraft.core.item.ItemFood;
 import net.minecraft.core.item.ItemStack;
@@ -30,15 +29,13 @@ public abstract class RawMeatMix {
 		)
 	)
 	private void damagePlayerFromRawPorkchop(ItemStack selfStack, World world, Player player, CallbackInfoReturnable<ItemStack> cir) {
-		if (TougherConfig.foodChanges) {
-			if (world.rand.nextInt(RAW_MEAT_POSION_CHANCE) == 0) {
-				if (!world.isClientSide && (Item) (Object) this == Items.FOOD_VENISON_RAW) {
-					player.hurt(null, 7, DamageType.GENERIC);
-				} else if (!world.isClientSide && (Item) (Object) this == Items.FOOD_PORKCHOP_RAW) {
-					player.hurt(null, 4, DamageType.GENERIC);
-				} else if (!world.isClientSide && (Item) (Object) this == Items.FOOD_FISH_RAW) {
-					player.hurt(null, 1, DamageType.GENERIC);
-				}
+		if (world.rand.nextInt(RAW_MEAT_POSION_CHANCE) == 0) {
+			if (!world.isClientSide && (Item) (Object) this == Items.FOOD_VENISON_RAW) {
+				player.hurt(null, 7, DamageType.GENERIC);
+			} else if (!world.isClientSide && (Item) (Object) this == Items.FOOD_PORKCHOP_RAW) {
+				player.hurt(null, 4, DamageType.GENERIC);
+			} else if (!world.isClientSide && (Item) (Object) this == Items.FOOD_FISH_RAW) {
+				player.hurt(null, 1, DamageType.GENERIC);
 			}
 		}
 	}

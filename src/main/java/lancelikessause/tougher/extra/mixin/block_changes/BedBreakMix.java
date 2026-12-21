@@ -1,6 +1,5 @@
 package lancelikessause.tougher.extra.mixin.block_changes;
 
-import lancelikessause.tougher.TougherConfig;
 import lancelikessause.tougher.extra.utils.BedHealthData;
 import net.minecraft.core.block.BlockLogicBed;
 import net.minecraft.core.block.Blocks;
@@ -24,7 +23,7 @@ public abstract class BedBreakMix {
 
 	@Inject(method = "onInteracted", at = @At("TAIL"))
 	private void breakBedAfterUse(World world, TilePosc pos, Player player, Side side, double xHit, double yHit, CallbackInfoReturnable<Boolean> cir) {
-		if (!TougherConfig.bedChanges || world.isClientSide || !cir.getReturnValue() || !player.isPlayerSleeping() || player.bedTilePos == null) {
+		if (world.isClientSide || !cir.getReturnValue() || !player.isPlayerSleeping() || player.bedTilePos == null) {
 			return;
 		}
 
